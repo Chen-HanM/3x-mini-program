@@ -1,0 +1,12 @@
+print("Hi!")
+print("This program calculates the expression: (a - b) + (a * b)")
+
+a_str = input("Enter the value for a: ")
+b_str = input("Enter the value for b: ")
+
+a = int(a_str)
+b = int(b_str)
+
+answer = (a - b) + (a * b)
+
+print("The answer is: " + str(answer))

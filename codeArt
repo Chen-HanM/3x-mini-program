@@ -1,0 +1,23 @@
+
+print("Hi!")
+print("Check out my new ASCII art!")
+choice = input("Do you want to see picture 1 or 2? ")
+
+art1 = """
+   /\_/\  
+  ( o.o ) 
+   > ^ <  
+"""
+
+art2 = """
+  |\_/|    
+  (o o)    
+  > ^ <    
+"""
+
+if choice == "1":
+    print(art1)
+elif choice == "2":
+    print(art2)
+else:
+    print("That is not a valid choice.")
